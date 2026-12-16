@@ -1,0 +1,91 @@
+{
+  "namespace": "QatlibQuantumManyBody",
+  "candidate_count": 1129,
+  "final_audit_batch": 144,
+  "groups": [
+    {
+      "id": "C21",
+      "name": "矩阵乘积态和传递算子",
+      "count": 103,
+      "first_batch": 1,
+      "last_batch": 13
+    },
+    {
+      "id": "C24",
+      "name": "纠缠面积律及局域传播界",
+      "count": 104,
+      "first_batch": 14,
+      "last_batch": 26
+    },
+    {
+      "id": "C23",
+      "name": "密度矩阵重整化与时间演化截断",
+      "count": 104,
+      "first_batch": 27,
+      "last_batch": 39
+    },
+    {
+      "id": "C22",
+      "name": "PEPS、MERA 与张量网络收缩",
+      "count": 103,
+      "first_batch": 40,
+      "last_batch": 52
+    },
+    {
+      "id": "C25",
+      "name": "量子淬火后的纠缠与弛豫",
+      "count": 103,
+      "first_batch": 53,
+      "last_batch": 65
+    },
+    {
+      "id": "C26",
+      "name": "多体局域化与无序动力学",
+      "count": 97,
+      "first_batch": 66,
+      "last_batch": 78
+    },
+    {
+      "id": "C27",
+      "name": "量子搅乱与乱序关联",
+      "count": 103,
+      "first_batch": 79,
+      "last_batch": 91
+    },
+    {
+      "id": "C28",
+      "name": "Floquet 周期驱动与时间晶体",
+      "count": 103,
+      "first_batch": 92,
+      "last_batch": 104
+    },
+    {
+      "id": "C29",
+      "name": "拓扑物态和几何不变量",
+      "count": 103,
+      "first_batch": 105,
+      "last_batch": 117
+    },
+    {
+      "id": "C30",
+      "name": "本征态热化、谱统计与量子混沌",
+      "count": 103,
+      "first_batch": 118,
+      "last_batch": 130
+    },
+    {
+      "id": "D11",
+      "name": "非厄米演化、PT 对称与例外点",
+      "count": 103,
+      "first_batch": 131,
+      "last_batch": 143
+    }
+  ],
+  "sha256": "996b7f266c09d295efc3564bca244009096b34ac9a51cc7bdb5184ff06f16183",
+  "origin": {
+    "retrieved": "2026-12-01",
+    "source": "tracking-10000.csv",
+    "sha256": "ddbfc233346fe82935da6775695aec07377a7887bad9dc24d2e5b99a69eb8baf"
+  },
+  "assignment_date": "2026-12-16"
+}
