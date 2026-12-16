@@ -5,7 +5,7 @@ Copyright (c) 2026 Qatlib Contributors. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Qatlib Contributors
 Adapted from quantum-atlas-ai/qatlib v2026.12.10 for QatlibQuantumManyBody.
-Changes are limited to module header placement, this notice and the paper namespace.
+This adaptation also includes the rank-eighteen one-site and two-site counts.
 -/
 
 public import Mathlib.Algebra.Order.BigOperators.Group.Finset
@@ -141,5 +141,12 @@ theorem printed_basis_sizes :
     Fintype.card (Fin 10 × Fin 10 × Fin 10) = 1000 ∧ (8 : ℕ) * 8 = 64 := by
   rw [superblock_size, superblock_size]
   norm_num
+
+/-- The final rank-eighteen comparison uses three factors for one centre site
+and four for two centre sites. These numbers measure matrix order only. -/
+theorem enlarged_basis_sizes :
+    Fintype.card (Fin 18 × Fin 18 × Fin 18) = 5832 ∧
+    Fintype.card (Fin 18 × Fin 18 × Fin 18 × Fin 18) = 104976 := by
+  simp [Fintype.card_prod]
 
 end QatlibQuantumManyBody.Papers.OscDmrError14.MainResults.ModeGap
