@@ -4,6 +4,8 @@
 
 Tensor networks, locality, entanglement dynamics, topology and thermalization. The [scope](workflow/scope.json) assigns 1,129 [candidate papers](workflow/candidates.csv) to this repository. None have been admitted or registered. The Lean root has no domain declarations. Batch 144 is the final audit.
 
+We formalize original research papers. Reviews, surveys, tutorials, lecture notes and textbooks help locate primary sources. They remain available for citation and do not count as new formalization targets.
+
 | Group | Topic | Candidates | Batches |
 |---|---|---:|---:|
 | C21 | Matrix product states and transfer operators | 103 | 1–13 |
