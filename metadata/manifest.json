@@ -1,0 +1,17 @@
+{
+  "schema_version": 4,
+  "libraries": [
+    {
+      "repository": "quantum-atlas-ai/QatlibQuantumManyBody",
+      "namespace": "QatlibQuantumManyBody",
+      "commit": "6191ebd68eb776c5345f18f4b4ca6c3d5178e301",
+      "lean_toolchain": "leanprover/lean4:v4.35.0"
+    },
+    {
+      "repository": "quantum-atlas-ai/qatlib",
+      "namespace": "Qatlib",
+      "commit": "5f72bfa81db6e7b64c60b39397577722c660e150",
+      "lean_toolchain": "leanprover/lean4:v4.35.0"
+    }
+  ]
+}
