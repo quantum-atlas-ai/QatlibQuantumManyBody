@@ -1,5 +1,5 @@
 {
-  "qatlib": "45bde4085356ecb88785aa20a26862a49f091875",
+  "qatlib": "4a3384dd3613871b84221339a872183e20db77c6",
   "lean": "leanprover/lean4:v4.35.0",
   "reference_metadata": {
     "repository": "quantum-atlas-ai/qatlib-metadata",
@@ -12,5 +12,5 @@
     "commit": "aec0691856a1c85237d9ad94b28c4ff4a58f9db7",
     "track": "information"
   },
-  "lake_manifest_sha256": "11eed834017d500a147ab452402c077061955c4b649083ad2162288740151c68"
+  "lake_manifest_sha256": "df811b6a51a516c63ebcee036eacad1e9e76a7b95f60a59509af335bf7a48397"
 }
