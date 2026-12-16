@@ -1,3 +1,18 @@
 {
-  "papers": []
+  "papers": [
+    {
+      "paper_id": "OscDmrError14",
+      "arxiv_id": "1405.2438",
+      "source_version": "1405.2438v1",
+      "source_url": "https://arxiv.org/pdf/1405.2438v1",
+      "source_pdf_sha256": "02b47f98596bef56049613151c4aca4e88b8eb5c41ffa78b60a13055d2ad5c84",
+      "title": "Error analysis of the density-matrix renormalization group algorithm for a chain of harmonic oscillators",
+      "batch": 27,
+      "field": "C23",
+      "field_ordinal": 8,
+      "qatlas_id": "qa_01m0qv3akz19jbg4cj85y1cgem",
+      "locator": "PDF pp. 2–3, Fig. 1(a), Eqs. (1)–(3) / PDF pp. 2, 4–5, 8, Fig. 1(b), retained basis and rank-eighteen comparison",
+      "target": "For the frequencies specified by Eq. (3), the first nonvacuum occupation attains the smallest excitation energy. The proof shows that this energy is twice the positive printed Eq. (5) value, consistent with e001. The derivation of Eq. (3) by diagonalizing the fixed-endpoint chain, the closed-form vacuum energy and the operator normal form of Eqs. (6)–(7) remain open."
+    }
+  ]
 }

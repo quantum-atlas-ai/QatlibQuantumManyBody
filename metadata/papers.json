@@ -1,0 +1,23 @@
+{
+  "OscDmrError14": {
+    "arxiv_id": "1405.2438",
+    "authors": [
+      "Yongjun Ma",
+      "Jiaxiang Wang",
+      "Xinye Xu",
+      "Qi Wei",
+      "Sabre Kais"
+    ],
+    "cited_by": [],
+    "claims": 4,
+    "doi": "10.1088/0256-307x/31/6/060501",
+    "file": "metadata/papers/OscDmrError14.json",
+    "modules": [
+      "QatlibQuantumManyBody.Papers.OscDmrError14.MainResults.ModeGap"
+    ],
+    "supplemental_results": 0,
+    "theorems": 10,
+    "title": "Error analysis of the density-matrix renormalization group algorithm for a chain of harmonic oscillators",
+    "year": "2014"
+  }
+}

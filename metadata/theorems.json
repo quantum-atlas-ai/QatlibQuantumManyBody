@@ -1,0 +1,162 @@
+{
+  "QatlibQuantumManyBody.Papers.OscDmrError14.MainResults.ModeGap.angle_bounds": {
+    "file": "QatlibQuantumManyBody/Papers/OscDmrError14/MainResults/ModeGap.lean",
+    "module": "QatlibQuantumManyBody.Papers.OscDmrError14.MainResults.ModeGap",
+    "note": "The sine arguments for all physical modes belong to the positive monotone half interval.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "OscDmrError14"
+      }
+    ],
+    "statement": "theorem angle_bounds : ∀ {sites mode : ℕ},\n  1 ≤ mode →\n    mode ≤ sites →\n      0 < QatlibQuantumManyBody.Papers.OscDmrError14.MainResults.ModeGap.angle sites mode ∧\n        QatlibQuantumManyBody.Papers.OscDmrError14.MainResults.ModeGap.angle sites mode ≤ Real.pi / 2",
+    "statement_sha256": "9ede8e6a5e06c87972bd973aa6177de022977208a8135d1520c4a07f346ed994"
+  },
+  "QatlibQuantumManyBody.Papers.OscDmrError14.MainResults.ModeGap.enlarged_basis_sizes": {
+    "file": "QatlibQuantumManyBody/Papers/OscDmrError14/MainResults/ModeGap.lean",
+    "module": "QatlibQuantumManyBody.Papers.OscDmrError14.MainResults.ModeGap",
+    "note": "The final rank-eighteen comparison uses three factors for one centre site\nand four for two centre sites. These numbers measure matrix order only.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "OscDmrError14"
+      }
+    ],
+    "statement": "theorem enlarged_basis_sizes : Fintype.card (Fin 18 × Fin 18 × Fin 18) = 5832 ∧ Fintype.card (Fin 18 × Fin 18 × Fin 18 × Fin 18) = 104976",
+    "statement_sha256": "5123fd46cb24e06d98f95722f45d4e489a5589cd845d28204fae9fc13b757d0d"
+  },
+  "QatlibQuantumManyBody.Papers.OscDmrError14.MainResults.ModeGap.excitation_attains": {
+    "file": "QatlibQuantumManyBody/Papers/OscDmrError14/MainResults/ModeGap.lean",
+    "module": "QatlibQuantumManyBody.Papers.OscDmrError14.MainResults.ModeGap",
+    "note": "Occupying only the first mode attains the lower bound.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "OscDmrError14"
+      }
+    ],
+    "statement": "theorem excitation_attains : ∀ {sites : ℕ},\n  0 < sites →\n    ∀ (hbar : ℝ),\n      ∃ occupation,\n        (∃ mode, 0 < occupation mode) ∧\n          QatlibQuantumManyBody.Papers.OscDmrError14.MainResults.ModeGap.excitation hbar sites occupation =\n            QatlibQuantumManyBody.Papers.OscDmrError14.MainResults.ModeGap.quantum hbar sites 1",
+    "statement_sha256": "5980a446da05b9d2ed845a3009cd856560ca53151c37b2d0847292abadff8626"
+  },
+  "QatlibQuantumManyBody.Papers.OscDmrError14.MainResults.ModeGap.excitation_lower_bound": {
+    "file": "QatlibQuantumManyBody/Papers/OscDmrError14/MainResults/ModeGap.lean",
+    "module": "QatlibQuantumManyBody.Papers.OscDmrError14.MainResults.ModeGap",
+    "note": "Every nonvacuum occupation costs at least one quantum in the lowest mode.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "OscDmrError14"
+      }
+    ],
+    "statement": "theorem excitation_lower_bound : ∀ {sites : ℕ} {hbar : ℝ},\n  0 ≤ hbar →\n    ∀ {occupation : Fin sites → ℕ},\n      (∃ mode, 0 < occupation mode) →\n        QatlibQuantumManyBody.Papers.OscDmrError14.MainResults.ModeGap.quantum hbar sites 1 ≤\n          QatlibQuantumManyBody.Papers.OscDmrError14.MainResults.ModeGap.excitation hbar sites occupation",
+    "statement_sha256": "17b9443be56d06dcc05b42c436804f90e0a7cb5eb2079482837df06dc425e102"
+  },
+  "QatlibQuantumManyBody.Papers.OscDmrError14.MainResults.ModeGap.first_mode_min": {
+    "file": "QatlibQuantumManyBody/Papers/OscDmrError14/MainResults/ModeGap.lean",
+    "module": "QatlibQuantumManyBody.Papers.OscDmrError14.MainResults.ModeGap",
+    "note": "Among the physical modes the first mode has the smallest excitation quantum.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "OscDmrError14"
+      }
+    ],
+    "statement": "theorem first_mode_min : ∀ {sites mode : ℕ} {hbar : ℝ},\n  0 ≤ hbar →\n    1 ≤ mode →\n      mode ≤ sites →\n        QatlibQuantumManyBody.Papers.OscDmrError14.MainResults.ModeGap.quantum hbar sites 1 ≤\n          QatlibQuantumManyBody.Papers.OscDmrError14.MainResults.ModeGap.quantum hbar sites mode",
+    "statement_sha256": "50b655f5410a9ac98be2070a2e94c7da900b47a659fbb24238822d2c75fbbca6"
+  },
+  "QatlibQuantumManyBody.Papers.OscDmrError14.MainResults.ModeGap.gap_twice_printed": {
+    "file": "QatlibQuantumManyBody/Papers/OscDmrError14/MainResults/ModeGap.lean",
+    "module": "QatlibQuantumManyBody.Papers.OscDmrError14.MainResults.ModeGap",
+    "note": "The lowest quantum from Eq. (3) is twice the expression printed in Eq. (5).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "OscDmrError14"
+      }
+    ],
+    "statement": "theorem gap_twice_printed : ∀ {sites : ℕ},\n  0 < sites →\n    ∀ (hbar : ℝ),\n      QatlibQuantumManyBody.Papers.OscDmrError14.MainResults.ModeGap.quantum hbar sites 1 =\n        2 * QatlibQuantumManyBody.Papers.OscDmrError14.MainResults.ModeGap.printedGap hbar sites",
+    "statement_sha256": "a8763f3fdbede99b4b5627d7c7c6c0b9c03b68c3e0a392b6ca3c4d209c590d03"
+  },
+  "QatlibQuantumManyBody.Papers.OscDmrError14.MainResults.ModeGap.positive_sine": {
+    "file": "QatlibQuantumManyBody/Papers/OscDmrError14/MainResults/ModeGap.lean",
+    "module": "QatlibQuantumManyBody.Papers.OscDmrError14.MainResults.ModeGap",
+    "note": "For a physical mode the sine in Eq. (3) is positive.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "OscDmrError14"
+      }
+    ],
+    "statement": "theorem positive_sine : ∀ {sites mode : ℕ},\n  1 ≤ mode →\n    mode ≤ sites → 0 < Real.sin (QatlibQuantumManyBody.Papers.OscDmrError14.MainResults.ModeGap.angle sites mode)",
+    "statement_sha256": "88efb2555a78cecc917e21c6170df003dc0a1f7008fb80979c0c5966575ca999"
+  },
+  "QatlibQuantumManyBody.Papers.OscDmrError14.MainResults.ModeGap.printed_basis_sizes": {
+    "file": "QatlibQuantumManyBody/Papers/OscDmrError14/MainResults/ModeGap.lean",
+    "module": "QatlibQuantumManyBody.Papers.OscDmrError14.MainResults.ModeGap",
+    "note": "The one-site superblocks with uniform ranks eight and ten have sizes 512 and 1000.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "OscDmrError14"
+      }
+    ],
+    "statement": "theorem printed_basis_sizes : Fintype.card (Fin 8 × Fin 8 × Fin 8) = 512 ∧ Fintype.card (Fin 10 × Fin 10 × Fin 10) = 1000 ∧ 8 * 8 = 64",
+    "statement_sha256": "e055cd4177e48ca51f542bbe715df235ee3c6d509f9a9f611e1e3cba7e8ab41a"
+  },
+  "QatlibQuantumManyBody.Papers.OscDmrError14.MainResults.ModeGap.printed_gap_strict": {
+    "file": "QatlibQuantumManyBody/Papers/OscDmrError14/MainResults/ModeGap.lean",
+    "module": "QatlibQuantumManyBody.Papers.OscDmrError14.MainResults.ModeGap",
+    "note": "A positive Planck scale makes the discrepancy with the printed gap strict.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "OscDmrError14"
+      }
+    ],
+    "statement": "theorem printed_gap_strict : ∀ {sites : ℕ} {hbar : ℝ},\n  0 < sites →\n    0 < hbar →\n      QatlibQuantumManyBody.Papers.OscDmrError14.MainResults.ModeGap.printedGap hbar sites <\n        QatlibQuantumManyBody.Papers.OscDmrError14.MainResults.ModeGap.quantum hbar sites 1",
+    "statement_sha256": "927796799aca7ce25f809a5983ecf61dc4bca774e84de67cb5f873e5f8e899d1"
+  },
+  "QatlibQuantumManyBody.Papers.OscDmrError14.MainResults.ModeGap.superblock_size": {
+    "file": "QatlibQuantumManyBody/Papers/OscDmrError14/MainResults/ModeGap.lean",
+    "module": "QatlibQuantumManyBody.Papers.OscDmrError14.MainResults.ModeGap",
+    "note": "Count the basis labels for a left block, one central site and a right block.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "OscDmrError14"
+      }
+    ],
+    "statement": "theorem superblock_size : ∀ (left centre right : ℕ), Fintype.card (Fin left × Fin centre × Fin right) = left * centre * right",
+    "statement_sha256": "abedd4e574fba912d20a21743485f1e79a330f252c9f31f648e48f33dfd4c220"
+  }
+}

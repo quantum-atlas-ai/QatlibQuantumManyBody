@@ -1,0 +1,110 @@
+{
+  "paper_id": "OscDmrError14",
+  "source_sha256": "02b47f98596bef56049613151c4aca4e88b8eb5c41ffa78b60a13055d2ad5c84",
+  "library_commit": "91e2a5ed1947345ba3112db5559cd8dbd1f1c4a7",
+  "dimensions": {
+    "asymptotic": {
+      "reason": "Figs. 3–5 and the accompanying discussion report finite-size numerical trends in physical gaps, DMRG errors and density eigenvalues. The paper states no asymptotic algorithmic complexity bound in chain length or accuracy.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The source is a classical DMRG numerical study of an oscillator chain and contains no quantum circuit or gate-level construction. Entanglement entropy is computed as an observable, not as a circuit resource.",
+      "claims": {}
+    },
+    "math": {
+      "boundary": "For the frequencies specified by Eq. (3), the first nonvacuum occupation attains the smallest excitation energy. The proof shows that this energy is twice the positive printed Eq. (5) value, consistent with e001. The derivation of Eq. (3) by diagonalizing the fixed-endpoint chain, the closed-form vacuum energy and the operator normal form of Eqs. (6)–(7) remain open.",
+      "target": "Exact normal-mode spectrum of the fixed-endpoint oscillator chain: the dispersion of Eq. (3), the zero-point energy of Eq. (4), and the ground-to-first-excited gap of Eq. (5) with the corrected factor of two.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumManyBody.Papers.OscDmrError14.MainResults.ModeGap.angle_bounds": {
+              "coverage": "restricted",
+              "note": "Eq. (3). The finite index range and sign follow from the proposed dispersion. Derivation of the dispersion is open."
+            },
+            "QatlibQuantumManyBody.Papers.OscDmrError14.MainResults.ModeGap.positive_sine": {
+              "coverage": "restricted",
+              "note": "Eq. (3). The finite index range and sign follow from the proposed dispersion. Derivation of the dispersion is open."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c004": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumManyBody.Papers.OscDmrError14.MainResults.ModeGap.enlarged_basis_sizes": {
+              "coverage": "restricted",
+              "note": "PDF p. 8. Exact label counts for three and four factors at rank eighteen. No eigensolver complexity claim."
+            }
+          }
+        }
+      }
+    },
+    "resource": {
+      "boundary": "One-site and two-site dimensions are checked by exact finite products, including 18³ = 5832 and 18⁴ = 104976. Eigensolver and sweep costs remain outside this result.",
+      "target": "Basis-size and matrix-order accounting for the DMRG superblock: 8^3 = 512 versus 10^3 = 1000, with the intermediate 8 x 8 = 64 product.",
+      "claims": {
+        "c004": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumManyBody.Papers.OscDmrError14.MainResults.ModeGap.enlarged_basis_sizes": {
+              "coverage": "restricted",
+              "note": "PDF p. 8. Exact label counts for three and four factors at rank eighteen. No eigensolver complexity claim."
+            }
+          }
+        }
+      }
+    }
+  },
+  "extraction": {
+    "kind": "original_theory",
+    "contributions": {
+      "PDF pp. 2–3, Fig. 1(a), Eqs. (1)–(3)": [
+        "c001"
+      ],
+      "PDF p. 3, Eqs. (3)–(5)": [
+        "c002"
+      ],
+      "PDF p. 3, Eqs. (6)–(7)": [
+        "c003"
+      ],
+      "PDF pp. 2, 4–5, 8, Fig. 1(b), retained basis and rank-eighteen comparison": [
+        "c004"
+      ]
+    },
+    "checks": {
+      "c001": {
+        "test": "For one site and mode one the argument of the sine is π/4. The positivity test depends on the fixed-end convention.",
+        "errata": []
+      },
+      "c002": {
+        "test": "A single first-mode excitation costs one full quantum. The one-half in the vacuum contribution cannot be reused for the gap.",
+        "errata": [
+          "e001"
+        ]
+      },
+      "c003": {
+        "test": "No ladder-operator expansion is certified by counting the basis elements or minimizing mode energies.",
+        "errata": []
+      },
+      "c004": {
+        "test": "At rank eight, two labels give 64 and three give 512. At rank eighteen, three and four labels give 5832 and 104976.",
+        "errata": [
+          "e002"
+        ]
+      }
+    }
+  }
+}

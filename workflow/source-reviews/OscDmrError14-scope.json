@@ -1,0 +1,54 @@
+{
+  "paper_id": "OscDmrError14",
+  "library_commit": "91e2a5ed1947345ba3112db5559cd8dbd1f1c4a7",
+  "source_sha256": "02b47f98596bef56049613151c4aca4e88b8eb5c41ffa78b60a13055d2ad5c84",
+  "delivery": "individual results and findings",
+  "accepted_claim_scopes": [
+    "c001",
+    "c004"
+  ],
+  "findings": [
+    "e001",
+    "e002"
+  ],
+  "open_claims": [
+    "c002",
+    "c003"
+  ],
+  "claims": {
+    "c001": {
+      "rank": "C",
+      "aspects": {
+        "math": "C"
+      },
+      "errata": []
+    },
+    "c002": {
+      "rank": "D",
+      "aspects": {
+        "math": "D"
+      },
+      "errata": [
+        "e001"
+      ]
+    },
+    "c003": {
+      "rank": "D",
+      "aspects": {
+        "math": "D"
+      },
+      "errata": []
+    },
+    "c004": {
+      "rank": "C",
+      "aspects": {
+        "math": "C",
+        "resource": "C"
+      },
+      "errata": [
+        "e002"
+      ]
+    }
+  },
+  "full_paper_coverage": false
+}

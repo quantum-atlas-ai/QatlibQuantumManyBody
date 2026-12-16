@@ -1,3 +1,28 @@
 {
-  "works": []
+  "works": [
+    {
+      "id": "arxiv:1405.2438",
+      "aliases": [
+        "doi:10.1088/0256-307x/31/6/060501"
+      ],
+      "source_version": "1405.2438v1",
+      "source_sha256": "02b47f98596bef56049613151c4aca4e88b8eb5c41ffa78b60a13055d2ad5c84",
+      "implementations": [
+        {
+          "library": "Qatlib",
+          "repository": "quantum-atlas-ai/qatlib-metadata",
+          "ref": "v2026.12.10",
+          "paper_path": "metadata/papers/OscDmrError14.json",
+          "lean_commit": "45bde4085356ecb88785aa20a26862a49f091875",
+          "rating_source": "paper_record"
+        },
+        {
+          "library": "QatlibQuantumManyBody",
+          "paper_path": "metadata/papers/OscDmrError14.json",
+          "lean_commit": "91e2a5ed1947345ba3112db5559cd8dbd1f1c4a7",
+          "rating_source": "paper_record"
+        }
+      ]
+    }
+  ]
 }
