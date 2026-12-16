@@ -1,10 +1,10 @@
 {
-  "qatlib": "5f72bfa81db6e7b64c60b39397577722c660e150",
+  "qatlib": "45bde4085356ecb88785aa20a26862a49f091875",
   "lean": "leanprover/lean4:v4.35.0",
   "reference_metadata": {
     "repository": "quantum-atlas-ai/qatlib-metadata",
-    "tag": "v4.0.6",
-    "commit": "d8d189276c3e11fe328f5908eab90ef652e12d97"
+    "tag": "v2026.12.10",
+    "commit": "4709aa5d37669c7c8e576c5c52600793329d10d6"
   },
   "namespace": "QatlibQuantumManyBody",
   "template": {
@@ -12,5 +12,5 @@
     "commit": "aec0691856a1c85237d9ad94b28c4ff4a58f9db7",
     "track": "information"
   },
-  "lake_manifest_sha256": "5540c27d5b54332f9d0d827190c6d2b313e769ff7a5f719b1bc0e9c89ac64494"
+  "lake_manifest_sha256": "11eed834017d500a147ab452402c077061955c4b649083ad2162288740151c68"
 }
