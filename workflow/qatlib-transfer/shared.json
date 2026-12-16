@@ -1,0 +1,122 @@
+{
+  "Qatlib.Concepts.AmplitudeCore.PreparedReadout.prepared_ae_access_ledger": {
+    "module": "Qatlib.Concepts.Search.Amplitude.AmplitudeCore.PreparedReadout.PreparedAmplitudeEstimation",
+    "file": "Qatlib/Concepts/Search/Amplitude/AmplitudeCore/PreparedReadout/PreparedAmplitudeEstimation.lean",
+    "statement": "theorem prepared_ae_access_ledger : ∀ {I : Type} [Fintype I] [inst : DecidableEq I] (M : ℕ),\n  0 < M →\n    ∀ (A : Matrix I I ℂ) (j : I),\n      Qatlib.Foundations.QueryWordCore.Circuit.QueryCount\n            (Qatlib.Concepts.AmplitudeCore.PreparedReadout.countedAECircuit M A j) =\n          M - 1 ∧\n        Qatlib.Foundations.QueryWordCore.Circuit.GateCount\n              (Qatlib.Concepts.AmplitudeCore.PreparedReadout.countedAECircuit M A j) =\n            5 * (M - 1) + 3 ∧\n          Qatlib.Concepts.AmplitudeCore.PreparedReadout.aeInputAccesses\n                (Qatlib.Concepts.AmplitudeCore.PreparedReadout.aeAccessWord M) =\n              2 * (M - 1) + 1 ∧\n            Qatlib.Concepts.AmplitudeCore.PreparedReadout.aeSourceReflections\n                (Qatlib.Concepts.AmplitudeCore.PreparedReadout.aeAccessWord M) =\n              M - 1",
+    "statement_sha256": "09d7b6193d808bd00347c27a8536c11aea83586bb8346e2512112dd1fa2121b7",
+    "note": "The prepared circuit uses `M - 1` marking queries, `5 * (M - 1) + 3` gates, `2 * (M - 1) +\n1` preparation accesses, and `M - 1` source reflections.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.AmplitudeCore.PreparedReadout.prepared_ae_bhmt_error_and_endpoints": {
+    "module": "Qatlib.Concepts.Search.Amplitude.AmplitudeCore.PreparedReadout.PreparedAmplitudeEstimation",
+    "file": "Qatlib/Concepts/Search/Amplitude/AmplitudeCore/PreparedReadout/PreparedAmplitudeEstimation.lean",
+    "statement": "theorem prepared_ae_bhmt_error_and_endpoints : ∀ {I : Type} [inst : Fintype I] [inst_1 : DecidableEq I] (M : ℕ) (hM : 2 ≤ M) (A : Matrix I I ℂ) (j : I) (S : Finset I)\n  (hA : A ∈ 𝐔[I]),\n  let a :=\n    Qatlib.Foundations.PureStateMath.MeasureProb (Qatlib.Concepts.LchsSimulation.StaticLchs.preparedAAState A j) S;\n  ∑ z with\n        |Qatlib.Concepts.AmplitudeCore.PreparedReadout.aeEstimate M z - a| ≤\n          2 * Real.pi * √(a * (1 - a)) / ↑M + Real.pi ^ 2 / ↑M ^ 2,\n        (Qatlib.Concepts.AmplitudeCore.PreparedReadout.aeLaw M A j S hA hM).prob z ≥\n      8 / Real.pi ^ 2 ∧\n    (a = 0 → (Qatlib.Concepts.AmplitudeCore.PreparedReadout.aeLaw M A j S hA hM).prob ⟨0, ⋯⟩ = 1) ∧\n      (a = 1 →\n        2 ∣ M →\n          ∑ z with Qatlib.Concepts.AmplitudeCore.PreparedReadout.aeEstimate M z = 1,\n              (Qatlib.Concepts.AmplitudeCore.PreparedReadout.aeLaw M A j S hA hM).prob z =\n            1)",
+    "statement_sha256": "7b9a3db716f548582ef96cfc0cf02dd9388eb25ffd4b84c22ce06ff628a76d19",
+    "note": "The BHMT amplitude-error bound holds with probability at least `8 / π²`; zero amplitude is\ndecoded exactly, as is unit amplitude when `M` is even [BrassardEtAl2002].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.AmplitudeCore.PreparedReadout.prepared_ae_expanded_access_and_output": {
+    "module": "Qatlib.Concepts.Search.Amplitude.AmplitudeCore.PreparedReadout.PreparedAmplitudeEstimation",
+    "file": "Qatlib/Concepts/Search/Amplitude/AmplitudeCore/PreparedReadout/PreparedAmplitudeEstimation.lean",
+    "statement": "theorem prepared_ae_expanded_access_and_output : ∀ {I : Type} [inst : Fintype I] [inst_1 : DecidableEq I] (M : ℕ) (hM : 2 ≤ M) (A : Matrix I I ℂ) (j : I) (S : Finset I)\n  (hA : A ∈ 𝐔[I]),\n  have input :=\n    Qatlib.Foundations.PureStateMath.TensorState (Qatlib.Foundations.PureStateMath.Ket ⟨0, ⋯⟩)\n      (Qatlib.Foundations.PureStateMath.TensorState (Qatlib.Foundations.PureStateMath.Ket false)\n        (Qatlib.Foundations.PureStateMath.Ket j));\n  have O :=\n    Qatlib.Foundations.PureStateMath.TensorGate 1\n      (Qatlib.Concepts.LocalMachine.LocalTransport.controlOracle\n        (Qatlib.Concepts.LchsSimulation.StaticLchs.preparedMark S));\n  have out :=\n    Qatlib.Foundations.QueryWordCore.Circuit.Run O\n      (Qatlib.Concepts.AmplitudeCore.PreparedReadout.countedAECircuit M A j) input;\n  Qatlib.Foundations.QueryWordCore.Circuit.QueryCount\n        (Qatlib.Concepts.AmplitudeCore.PreparedReadout.countedAECircuit M A j) =\n      M - 1 ∧\n    Qatlib.Foundations.QueryWordCore.Circuit.GateCount\n          (Qatlib.Concepts.AmplitudeCore.PreparedReadout.countedAECircuit M A j) =\n        5 * (M - 1) + 3 ∧\n      Qatlib.Foundations.QueryWordCore.Circuit.IsUnitaryCircuit\n          (Qatlib.Concepts.AmplitudeCore.PreparedReadout.countedAECircuit M A j) ∧\n        Qatlib.Foundations.PureStateMath.Normalized out ∧\n          (∀ (z : Fin M),\n              (Qatlib.Concepts.AmplitudeCore.PreparedReadout.aeLaw M A j S hA hM).prob z =\n                Qatlib.Foundations.PureStateMath.MeasureProb out {p | p.1 = z}) ∧\n            ∀ (z : Fin M) (i : I), out (z, true, i) = 0",
+    "statement_sha256": "26fccb1239bdd144f94cfd8e263b78b482a35acfead82d99ee5036727d569f7c",
+    "note": "The expanded circuit has the stated query and gate counts, is unitary, and produces a\nnormalized state with counter law `aeLaw` and zero amplitude on flag `true`\n[BrassardEtAl2002].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.AmplitudeCore.PreparedReadout.prepared_ae_separate_access_counts": {
+    "module": "Qatlib.Concepts.Search.Amplitude.AmplitudeCore.PreparedReadout.PreparedAmplitudeEstimation",
+    "file": "Qatlib/Concepts/Search/Amplitude/AmplitudeCore/PreparedReadout/PreparedAmplitudeEstimation.lean",
+    "statement": "theorem prepared_ae_separate_access_counts : ∀ {I : Type} [Fintype I] [inst : DecidableEq I] (M : ℕ),\n  0 < M →\n    Qatlib.Concepts.AmplitudeCore.PreparedReadout.aeForwardAccesses\n          (Qatlib.Concepts.AmplitudeCore.PreparedReadout.aeAccessWord M) =\n        M ∧\n      Qatlib.Concepts.AmplitudeCore.PreparedReadout.aeBackwardAccesses\n            (Qatlib.Concepts.AmplitudeCore.PreparedReadout.aeAccessWord M) =\n          M - 1 ∧\n        Qatlib.Concepts.AmplitudeCore.PreparedReadout.aeFixedMacros\n              (Qatlib.Concepts.AmplitudeCore.PreparedReadout.aeFlagAccessWord M) =\n            2 * (M - 1) ∧\n          Qatlib.Concepts.AmplitudeCore.PreparedReadout.aeFixedMacros\n              (Qatlib.Concepts.AmplitudeCore.PreparedReadout.aeFourierAccessWord M) =\n            2",
+    "statement_sha256": "8426e6466b2d4dc2f0fd2aab797ec87989ec81690695d914ed66bf197f2172b2",
+    "note": "The full word has `M` forward and `M - 1` backward accesses; its flag loop has `2 * (M - 1)`\nfixed macros and its Fourier portion has two.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.GkslBridge.GkslBridge.g2": {
+    "module": "Qatlib.Concepts.Dynamics.OpenSystems.GkslBridge.GkslBridge.GKSLModelBridge",
+    "file": "Qatlib/Concepts/Dynamics/OpenSystems/GkslBridge/GkslBridge/GKSLModelBridge.lean",
+    "statement": "theorem g2 : ∀ (D : ℕ) (G : Qatlib.Concepts.LindbladFlow.GkslSemigroup.GKSL D) (ρ : Qatlib.Foundations.PureStateMath.Operator D),\n  Qatlib.Foundations.PureStateMath.IsDensityOperator ρ →\n    Matrix.PosDef ρ →\n      Qatlib.Foundations.DirichletForm.KmsDirichlet.KmsSelfAdjoint ρ\n          (Qatlib.Concepts.LindbladFlow.GkslSemigroup.gkslHeisenbergMap G) →\n        ∀ (γ : ℝ),\n          Qatlib.Foundations.DirichletForm.KmsDirichlet.KmsGapAtLeast ρ\n              (Qatlib.Concepts.LindbladFlow.GkslSemigroup.gkslHeisenbergMap G) γ →\n            ∀ (σ : Qatlib.Foundations.PureStateMath.Operator D),\n              Qatlib.Foundations.PureStateMath.IsDensityOperator σ →\n                ∀ (t : ℝ),\n                  0 ≤ t →\n                    have T := { ham := G.ham, jumps := G.jumps };\n                    Qatlib.Concepts.LindbladFlow.GkslSemigroup.traceDistance\n                        (Qatlib.Concepts.GkslBridge.GkslBridge.evolveAt T t σ) ρ ≤\n                      Real.exp (-γ * t) *\n                          Qatlib.Foundations.DirichletForm.KmsDirichlet.kmsNorm ρ\n                            (Qatlib.Concepts.LindbladFlow.GkslSemigroup.kmsDensityRatio ρ (σ - ρ)) /\n                        2",
+    "statement_sha256": "cdbc4e8afada3a0b9dea70d4112ef1da79fcb3a415033289ae38ab78cfbdd638",
+    "note": "Under the positive-definite reference-density, KMS self-adjointness, and KMS gap hypotheses,\nthe converted evolution satisfies the stated exponential trace-distance bound.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.LindbladFlow.GkslSemigroup.lindblad_traceDistance_le_inverse_sqrt": {
+    "module": "Qatlib.Concepts.Dynamics.OpenSystems.LindbladFlow.GkslSemigroup.LindbladSemigroupKmsMixing",
+    "file": "Qatlib/Concepts/Dynamics/OpenSystems/LindbladFlow/GkslSemigroup/LindbladSemigroupKmsMixing.lean",
+    "statement": "theorem lindblad_traceDistance_le_inverse_sqrt : ∀ {D : ℕ} (G : Qatlib.Concepts.LindbladFlow.GkslSemigroup.GKSL D) {ρ : Qatlib.Foundations.PureStateMath.Operator D},\n  Qatlib.Foundations.PureStateMath.IsDensityOperator ρ →\n    Matrix.PosDef ρ →\n      Qatlib.Foundations.DirichletForm.KmsDirichlet.KmsSelfAdjoint ρ\n          (Qatlib.Concepts.LindbladFlow.GkslSemigroup.gkslHeisenbergMap G) →\n        ∀ (γ : ℝ),\n          Qatlib.Foundations.DirichletForm.KmsDirichlet.KmsGapAtLeast ρ\n              (Qatlib.Concepts.LindbladFlow.GkslSemigroup.gkslHeisenbergMap G) γ →\n            ∀ {σ : Qatlib.Foundations.PureStateMath.Operator D},\n              Qatlib.Foundations.PureStateMath.IsDensityOperator σ →\n                ∀ (t : ℝ),\n                  0 ≤ t →\n                    Qatlib.Concepts.LindbladFlow.GkslSemigroup.traceDistance\n                        (Qatlib.Concepts.LindbladFlow.GkslSemigroup.lindbladSemigroup G t σ) ρ ≤\n                      Real.exp (-γ * t) * ‖(CFC.sqrt ρ)⁻¹‖ / 2",
+    "statement_sha256": "a845775e09c790e322357e98e12cb767fc4b1e4f5947c3038ea6e925df308a9a",
+    "note": "Under KMS self-adjointness and a gap bound, trace distance decays exponentially with\nprefactor half the inverse-square-root norm of the reference density.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.LindbladFlow.GkslSemigroup.lindblad_traceDistance_le_of_heisenberg_kmsGap": {
+    "module": "Qatlib.Concepts.Dynamics.OpenSystems.LindbladFlow.GkslSemigroup.LindbladSemigroupKmsMixing",
+    "file": "Qatlib/Concepts/Dynamics/OpenSystems/LindbladFlow/GkslSemigroup/LindbladSemigroupKmsMixing.lean",
+    "statement": "theorem lindblad_traceDistance_le_of_heisenberg_kmsGap : ∀ {D : ℕ} (G : Qatlib.Concepts.LindbladFlow.GkslSemigroup.GKSL D) {ρ : Qatlib.Foundations.PureStateMath.Operator D},\n  Qatlib.Foundations.PureStateMath.IsDensityOperator ρ →\n    Matrix.PosDef ρ →\n      Qatlib.Foundations.DirichletForm.KmsDirichlet.KmsSelfAdjoint ρ\n          (Qatlib.Concepts.LindbladFlow.GkslSemigroup.gkslHeisenbergMap G) →\n        ∀ (γ : ℝ),\n          Qatlib.Foundations.DirichletForm.KmsDirichlet.KmsGapAtLeast ρ\n              (Qatlib.Concepts.LindbladFlow.GkslSemigroup.gkslHeisenbergMap G) γ →\n            ∀ {σ : Qatlib.Foundations.PureStateMath.Operator D},\n              Qatlib.Foundations.PureStateMath.IsDensityOperator σ →\n                ∀ (t : ℝ),\n                  0 ≤ t →\n                    Qatlib.Concepts.LindbladFlow.GkslSemigroup.traceDistance\n                        (Qatlib.Concepts.LindbladFlow.GkslSemigroup.lindbladSemigroup G t σ) ρ ≤\n                      Real.exp (-γ * t) *\n                          Qatlib.Foundations.DirichletForm.KmsDirichlet.kmsNorm ρ\n                            (Qatlib.Concepts.LindbladFlow.GkslSemigroup.kmsDensityRatio ρ (σ - ρ)) /\n                        2",
+    "statement_sha256": "1df2766ff8e2245719eecb33957a89cba9b83f44e0dd9538fda6def9a18637b6",
+    "note": "A KMS self-adjoint Heisenberg generator with gap at least `γ` gives exponential\ntrace-distance decay controlled by the initial centered density-ratio norm.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.LindbladFlow.GkslSemigroup.mixingTime_le_inverse_sqrt": {
+    "module": "Qatlib.Concepts.Dynamics.OpenSystems.LindbladFlow.GkslSemigroup.LindbladSemigroupKmsMixing",
+    "file": "Qatlib/Concepts/Dynamics/OpenSystems/LindbladFlow/GkslSemigroup/LindbladSemigroupKmsMixing.lean",
+    "statement": "theorem mixingTime_le_inverse_sqrt : ∀ {D : ℕ} (G : Qatlib.Concepts.LindbladFlow.GkslSemigroup.GKSL D) {ρ : Qatlib.Foundations.PureStateMath.Operator D},\n  Qatlib.Foundations.PureStateMath.IsDensityOperator ρ →\n    Matrix.PosDef ρ →\n      Qatlib.Foundations.DirichletForm.KmsDirichlet.KmsSelfAdjoint ρ\n          (Qatlib.Concepts.LindbladFlow.GkslSemigroup.gkslHeisenbergMap G) →\n        ∀ (γ : ℝ),\n          0 < γ →\n            Qatlib.Foundations.DirichletForm.KmsDirichlet.KmsGapAtLeast ρ\n                (Qatlib.Concepts.LindbladFlow.GkslSemigroup.gkslHeisenbergMap G) γ →\n              ∀ (η : ℝ),\n                0 < η →\n                  η ≤ 1 →\n                    Qatlib.Concepts.LindbladFlow.GkslSemigroup.mixingTime G ρ η ≠ ⊤ ∧\n                      (Qatlib.Concepts.LindbladFlow.GkslSemigroup.mixingTime G ρ η).toReal ≤\n                        Real.log ((‖(CFC.sqrt ρ)⁻¹‖ + 1) / η) / γ",
+    "statement_sha256": "e455084a2332284375fa90f0d0443f24c846a1f323e1d509c9d90a6207edeeb9",
+    "note": "A positive KMS gap gives finite mixing time bounded by `log ((‖(CFC.sqrt ρ)⁻¹‖ + 1) / η) /\nγ` for `0 < η ≤ 1`.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.MpsAdaptation.MpsTransfer.mpsEvalVectorCount_snd_k": {
+    "module": "Qatlib.Concepts.ManyBody.Networks.MpsAdaptation.MpsTransfer.TensorNetworkExt",
+    "file": "Qatlib/Concepts/ManyBody/Networks/MpsAdaptation/MpsTransfer/TensorNetworkExt.lean",
+    "statement": "theorem mpsEvalVectorCount_snd_k : ∀ {n d D : ℕ} {R : Type} [inst : CommRing R] [inst_1 : NeZero D] (A : Fin n → Fin d → Matrix (Fin D) (Fin D) R)\n  (x : Fin n → Fin d) (k : ℕ) (hk : k < n),\n  (Qatlib.Concepts.MpsAdaptation.MpsTransfer.mpsEvalVectorCount A x ⟨k, hk⟩).2 = k * (2 * D * D)",
+    "statement_sha256": "2751a2863e9754bff3c1782f641be104ff50616d541de46c1a873104102bb85f",
+    "note": "The operation count of the MPS evaluation vector at site `k` is `k * (2 * D * D)`.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.MpsAdaptation.MpsTransfer.mpsEvalWithCount_op_le": {
+    "module": "Qatlib.Concepts.ManyBody.Networks.MpsAdaptation.MpsTransfer.TensorNetworkExt",
+    "file": "Qatlib/Concepts/ManyBody/Networks/MpsAdaptation/MpsTransfer/TensorNetworkExt.lean",
+    "statement": "theorem mpsEvalWithCount_op_le : ∀ (n d D : ℕ) (hn : NeZero n) (hD : NeZero D) {R : Type} [inst : CommRing R]\n  (A : Fin n → Fin d → Matrix (Fin D) (Fin D) R) (x : Fin n → Fin d),\n  (Qatlib.Concepts.MpsAdaptation.MpsTransfer.mpsEvalWithCount A x).2 ≤\n    Qatlib.Concepts.MpsAdaptation.MpsTransfer.mpsEvalOpCount n D",
+    "statement_sha256": "cf5d0bc128bfb2644ac5a3cbbd789db0ebcc054a4aaca864b5519a8265400df3",
+    "note": "The count returned by the MPS evaluator is at most `mpsEvalOpCount n D`.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.SpectralSketch.SpectrumPerturb.ordered_hermitian_weyl_and_hoffman_wielandt": {
+    "module": "Qatlib.Concepts.Linear.Sketches.SpectralSketch.SpectrumPerturb.OrderedSpectralPerturbation",
+    "file": "Qatlib/Concepts/Linear/Sketches/SpectralSketch/SpectrumPerturb/OrderedSpectralPerturbation.lean",
+    "statement": "theorem ordered_hermitian_weyl_and_hoffman_wielandt : ∀ (I : Type) [inst : Fintype I] [inst_1 : DecidableEq I] (A B : Matrix I I ℂ) (hA : A.IsHermitian) (hB : B.IsHermitian),\n  (∀ (i : Fin (Fintype.card I)),\n      |Qatlib.Concepts.SpectralSketch.SpectrumPerturb.orderedHermitianValues hA i -\n            Qatlib.Concepts.SpectralSketch.SpectrumPerturb.orderedHermitianValues hB i| ≤\n        ‖A - B‖) ∧\n    ∑ i,\n        (Qatlib.Concepts.SpectralSketch.SpectrumPerturb.orderedHermitianValues hA i -\n            Qatlib.Concepts.SpectralSketch.SpectrumPerturb.orderedHermitianValues hB i) ^\n          2 ≤\n      Qatlib.Concepts.SpectralSketch.SpectrumPerturb.spectralFrobenius (A - B) ^ 2",
+    "statement_sha256": "210071e999e1c793b27e90bd86850a19f4af67d896d0441f0b34bd9c6cf0fd0c",
+    "note": "Ordered Hermitian eigenvalue differences satisfy the absolute Weyl operator norm bound and\nthe squared Hoffman–Wielandt Frobenius bound.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.SpectralSketch.SpectrumPerturb.rectangular_singular_weyl_and_mirsky": {
+    "module": "Qatlib.Concepts.Linear.Sketches.SpectralSketch.SpectrumPerturb.OrderedSpectralPerturbation",
+    "file": "Qatlib/Concepts/Linear/Sketches/SpectralSketch/SpectrumPerturb/OrderedSpectralPerturbation.lean",
+    "statement": "theorem rectangular_singular_weyl_and_mirsky : ∀ (O I : Type) [inst : Fintype O] [DecidableEq O] [inst_2 : Fintype I] [inst_3 : DecidableEq I] (A B : Matrix O I ℂ),\n  (∀ (i : ℕ),\n      |(Qatlib.Concepts.RandCompile.ChannelBudget.matrixSingularValues A) i -\n            (Qatlib.Concepts.RandCompile.ChannelBudget.matrixSingularValues B) i| ≤\n        ‖A - B‖) ∧\n    ∑ i ∈ Finset.range (Fintype.card I),\n        ((Qatlib.Concepts.RandCompile.ChannelBudget.matrixSingularValues A) i -\n            (Qatlib.Concepts.RandCompile.ChannelBudget.matrixSingularValues B) i) ^\n          2 ≤\n      Qatlib.Concepts.SpectralSketch.SpectrumPerturb.spectralFrobenius (A - B) ^ 2",
+    "statement_sha256": "7cbdb86142aa9778cebf3cbff058585bd248d536988b67690adb46e74e7a31c6",
+    "note": "Rectangular matrix singular value differences satisfy the absolute Weyl operator norm bound\nat every natural index and the squared Mirsky Frobenius bound over the input dimension.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.TensorNetwork.GaugeInvariance.clause2_clause2": {
+    "module": "Qatlib.Concepts.ManyBody.Networks.TensorNetwork.GaugeInvariance",
+    "file": "Qatlib/Concepts/ManyBody/Networks/TensorNetwork/GaugeInvariance.lean",
+    "statement": "theorem clause2_clause2 : ∀ (n d : ℕ) (ψ : (Fin n → Fin d) → ℂ),\n  ∑ x, Complex.normSq (ψ x) = 1 →\n    1 ≤ n →\n      ∃ D,\n        ∃ (hD : NeZero D),\n          ∃ A,\n            Qatlib.Concepts.MpsAdaptation.MpsTransfer.IsMpsRepresentation A ψ ∧\n              Qatlib.Concepts.MpsAdaptation.MpsTransfer.LeftCanonical A ∧\n                D = max 1 ((Finset.range n).sup fun c => Qatlib.Concepts.MpsAdaptation.MpsTransfer.cutRank n d ψ c)",
+    "statement_sha256": "91295f36478d833d766209598735f86b84241658854d3a666a0c8075f671d2a1",
+    "note": "Every normalized state on at least one site has an exact left-canonical MPS representation\nwith bond dimension equal to the maximum of one and its cut ranks before `n`. This\nformalizes the completeness and canonical-form construction associated with Theorem 1 of\n[PerezGarciaEtAl2007].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.TensorNetwork.GaugeInvariance.clause2_clause3": {
+    "module": "Qatlib.Concepts.ManyBody.Networks.TensorNetwork.GaugeInvariance",
+    "file": "Qatlib/Concepts/ManyBody/Networks/TensorNetwork/GaugeInvariance.lean",
+    "statement": "theorem clause2_clause3 : ∀ (n d : ℕ) (ψ : (Fin n → Fin d) → ℂ),\n  ∑ x, Complex.normSq (ψ x) = 1 →\n    1 ≤ n →\n      ∀ (D : ℕ),\n        0 < D →\n          ∃ (hD : NeZero D),\n            ∃ A,\n              ∑ x, Complex.normSq (Qatlib.Concepts.MpsAdaptation.MpsTransfer.mpsAmplitude A x - ψ x) ≤\n                2 * ∑ c ∈ Finset.range n, Qatlib.Concepts.MpsAdaptation.MpsTransfer.schmidtTailSq n d ψ c D",
+    "statement_sha256": "0f9cd3ccdee43437f96ca306f41165c4d5e0da0f04e4dfe432720c1ddc515cbc",
+    "note": "Every normalized state on at least one site has, for each positive bond dimension `D`, an\nMPS approximation with total squared amplitude error at most twice the sum of its discarded\nsquared Schmidt tails over cuts before `n`. This is the approximation estimate associated\nwith Theorem 15 of [PerezGarciaEtAl2007].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Foundations.DirichletForm.KmsDirichlet.kmsGap_transfer": {
+    "module": "Qatlib.Foundations.Discrete.Spectra.DirichletForm.KmsDirichlet.Basic",
+    "file": "Qatlib/Foundations/Discrete/Spectra/DirichletForm/KmsDirichlet/Basic.lean",
+    "statement": "theorem kmsGap_transfer : ∀ {D : ℕ} {ρ : Qatlib.Foundations.PureStateMath.Operator D}\n  {M N : Qatlib.Foundations.PureStateMath.Operator D →ₗ[ℂ] Qatlib.Foundations.PureStateMath.Operator D} {α : ℝ},\n  0 < α →\n    (∀ (O : Qatlib.Foundations.PureStateMath.Operator D),\n        Qatlib.Foundations.DirichletForm.KmsDirichlet.kmsDirichlet ρ N O ≤\n          α * Qatlib.Foundations.DirichletForm.KmsDirichlet.kmsDirichlet ρ M O) →\n      ∀ {r : ℝ},\n        Qatlib.Foundations.DirichletForm.KmsDirichlet.KmsGapAtLeast ρ N r →\n          Qatlib.Foundations.DirichletForm.KmsDirichlet.KmsGapAtLeast ρ M (r / α)",
+    "statement_sha256": "6e97dce764a3fc40f4b0402339c3e98bea38852c1ec4f0d406125c74f14adae0",
+    "note": "If the Dirichlet form of `N` is bounded above by `α > 0` times that of `M`, a KMS gap bound\n`r` for `N` gives a gap bound `r / α` for `M`; see [Kim2026].",
+    "note_source": "docstring"
+  }
+}

@@ -1,4 +1,364 @@
 {
+  "AdiabaticTop06": {
+    "arxiv_id": "quant-ph/0607145",
+    "authors": [
+      "Alioscia Hamma",
+      "Daniel A. Lidar"
+    ],
+    "cited_by": [],
+    "claims": 10,
+    "doi": "10.1103/physrevlett.100.030502",
+    "file": "metadata/papers/AdiabaticTop06.json",
+    "modules": [
+      "QatlibQuantumManyBody.Papers.AdiabaticTop06.MainResults.PauliEndpoint"
+    ],
+    "supplemental_results": 0,
+    "theorems": 5,
+    "title": "Adiabatic Preparation of Topological Order",
+    "year": "2006"
+  },
+  "BracketFlow22": {
+    "arxiv_id": "2201.07141",
+    "authors": [
+      "Matthew B. Hastings"
+    ],
+    "cited_by": [],
+    "claims": 6,
+    "file": "metadata/papers/BracketFlow22.json",
+    "modules": [
+      "QatlibQuantumManyBody.Papers.BracketFlow22.MainResults.FlowGenerator",
+      "QatlibQuantumManyBody.Papers.BracketFlow22.MainResults.PauliWitness"
+    ],
+    "supplemental_results": 0,
+    "theorems": 9,
+    "title": "On Lieb-Robinson Bounds for the Double Bracket Flow",
+    "year": "2022"
+  },
+  "ChargeProtect13": {
+    "arxiv_id": "1301.5339",
+    "authors": [
+      "Jan Carl Budich"
+    ],
+    "cited_by": [],
+    "claims": 7,
+    "file": "metadata/papers/ChargeProtect13.json",
+    "modules": [
+      "QatlibQuantumManyBody.Papers.ChargeProtect13.MainResults.InterpolationGap"
+    ],
+    "supplemental_results": 1,
+    "theorems": 7,
+    "title": "Charge conservation protected topological phases",
+    "year": "2013"
+  },
+  "DivergChaos12": {
+    "arxiv_id": "1203.6774",
+    "authors": [
+      "A. Kowalewska-Kudlaszyk",
+      "J. K. Kalaga",
+      "W. Leoński",
+      "V. Cao Long"
+    ],
+    "cited_by": [],
+    "claims": 5,
+    "doi": "10.1016/j.physleta.2012.02.049",
+    "file": "metadata/papers/DivergChaos12.json",
+    "modules": [
+      "QatlibQuantumManyBody.Papers.DivergChaos12.MainResults.KickedOscillator",
+      "QatlibQuantumManyBody.Papers.DivergChaos12.MainResults.PolynomialProxies"
+    ],
+    "supplemental_results": 3,
+    "theorems": 15,
+    "title": "Kullback-Leibler quantum divergence as an indicator of quantum chaos",
+    "year": "2012"
+  },
+  "FastHermitian06": {
+    "arxiv_id": "quant-ph/0609032",
+    "authors": [
+      "Carl M. Bender",
+      "Dorje C. Brody",
+      "Hugh F. Jones",
+      "Bernhard K. Meister"
+    ],
+    "cited_by": [],
+    "claims": 3,
+    "doi": "10.1103/PhysRevLett.98.040403",
+    "file": "metadata/papers/FastHermitian06.json",
+    "modules": [
+      "QatlibQuantumManyBody.Papers.FastHermitian06.MainResults.Defs",
+      "QatlibQuantumManyBody.Papers.FastHermitian06.MainResults.FixedGapScale",
+      "QatlibQuantumManyBody.Papers.FastHermitian06.MainResults.GeneralFinalState.Basic",
+      "QatlibQuantumManyBody.Papers.FastHermitian06.MainResults.GeneralFinalState.GeneralEvolution",
+      "QatlibQuantumManyBody.Papers.FastHermitian06.MainResults.SpinFlip"
+    ],
+    "supplemental_results": 6,
+    "theorems": 46,
+    "title": "Faster than Hermitian Quantum Mechanics",
+    "year": "2006"
+  },
+  "FastMixing26": {
+    "arxiv_id": "2606.26090",
+    "authors": [
+      "Thiago Bergamaschi"
+    ],
+    "cited_by": [],
+    "claims": 18,
+    "file": "metadata/papers/FastMixing26.json",
+    "modules": [
+      "QatlibQuantumManyBody.Papers.FastMixing26.MainResults.ClusterExpansion.SourceClusterExpansion",
+      "QatlibQuantumManyBody.Papers.FastMixing26.MainResults.ClusterTreeWeights",
+      "QatlibQuantumManyBody.Papers.FastMixing26.MainResults.Definitions.SourceDefinitions",
+      "QatlibQuantumManyBody.Papers.FastMixing26.MainResults.DirichletComparison.SourceDirichletComparison",
+      "QatlibQuantumManyBody.Papers.FastMixing26.MainResults.MainConclusions.SourceMainConclusions",
+      "QatlibQuantumManyBody.Papers.FastMixing26.MainResults.PseudoLindblad.SourcePseudoLindblad"
+    ],
+    "supplemental_results": 7,
+    "theorems": 27,
+    "title": "Fast mixing of all-to-all quantum systems at high temperatures",
+    "year": "2026"
+  },
+  "FermiHubbard20": {
+    "arxiv_id": "2010.07965",
+    "authors": [
+      "Frank Arute",
+      "Kunal Arya",
+      "Ryan Babbush",
+      "Dave Bacon",
+      "Joseph C. Bardin",
+      "Rami Barends",
+      "Andreas Bengtsson",
+      "Sergio Boixo",
+      "Michael Broughton",
+      "Bob B. Buckley",
+      "David A. Buell",
+      "Brian Burkett",
+      "Nicholas Bushnell",
+      "Yu Chen",
+      "Zijun Chen",
+      "Yu-An Chen",
+      "Ben Chiaro",
+      "Roberto Collins",
+      "Stephen J. Cotton",
+      "William Courtney",
+      "Sean Demura",
+      "Alan Derk",
+      "Andrew Dunsworth",
+      "Daniel Eppens",
+      "Thomas Eckl",
+      "Catherine Erickson",
+      "Edward Farhi",
+      "Austin Fowler",
+      "Brooks Foxen",
+      "Craig Gidney",
+      "Marissa Giustina",
+      "Rob Graff",
+      "Jonathan A. Gross",
+      "Steve Habegger",
+      "Matthew P. Harrigan",
+      "Alan Ho",
+      "Sabrina Hong",
+      "Trent Huang",
+      "William Huggins",
+      "Lev B. Ioffe",
+      "Sergei V. Isakov",
+      "Evan Jeffrey",
+      "Zhang Jiang",
+      "Cody Jones",
+      "Dvir Kafri",
+      "Kostyantyn Kechedzhi",
+      "Julian Kelly",
+      "Seon Kim",
+      "Paul V. Klimov",
+      "Alexander N. Korotkov",
+      "Fedor Kostritsa",
+      "David Landhuis",
+      "Pavel Laptev",
+      "Mike Lindmark",
+      "Erik Lucero",
+      "Michael Marthaler",
+      "Orion Martin",
+      "John M. Martinis",
+      "Anika Marusczyk",
+      "Sam McArdle",
+      "Jarrod R. McClean",
+      "Trevor McCourt",
+      "Matt McEwen",
+      "Anthony Megrant",
+      "Carlos Mejuto-Zaera",
+      "Xiao Mi",
+      "Masoud Mohseni",
+      "Wojciech Mruczkiewicz",
+      "Josh Mutus",
+      "Ofer Naaman",
+      "Matthew Neeley",
+      "Charles Neill",
+      "Hartmut Neven",
+      "Michael Newman",
+      "Murphy Yuezhen Niu",
+      "Thomas E. O'Brien",
+      "Eric Ostby",
+      "Bálint Pató",
+      "Andre Petukhov",
+      "Harald Putterman",
+      "Chris Quintana",
+      "Jan-Michael Reiner",
+      "Pedram Roushan",
+      "Nicholas C. Rubin",
+      "Daniel Sank",
+      "Kevin J. Satzinger",
+      "Vadim Smelyanskiy",
+      "Doug Strain",
+      "Kevin J. Sung",
+      "Peter Schmitteckert",
+      "Marco Szalay",
+      "Norm M. Tubman",
+      "Amit Vainsencher",
+      "Theodore White",
+      "Nicolas Vogt",
+      "Z. Jamie Yao",
+      "Ping Yeh",
+      "Adam Zalcman",
+      "Sebastian Zanker"
+    ],
+    "cited_by": [],
+    "claims": 1,
+    "file": "metadata/papers/FermiHubbard20.json",
+    "modules": [
+      "QatlibQuantumManyBody.Papers.FermiHubbard20.MainResults.DampingLaw",
+      "QatlibQuantumManyBody.Papers.FermiHubbard20.MainResults.SourceFermiHubbardModel",
+      "QatlibQuantumManyBody.Papers.FermiHubbard20.MainResults.SourceFloquetCalibration"
+    ],
+    "supplemental_results": 12,
+    "theorems": 25,
+    "title": "Observation of separated dynamics of charge and spin in the Fermi-Hubbard model",
+    "year": "2020"
+  },
+  "HarmMultiOtoc19": {
+    "arxiv_id": "1905.06743",
+    "authors": [
+      "Ghosh, Supriyo",
+      "Gupta, Kumar S.",
+      "Srivastava, Shashi C. L."
+    ],
+    "cited_by": [],
+    "claims": 7,
+    "doi": "10.1103/physreve.100.012215",
+    "file": "metadata/papers/HarmMultiOtoc19.json",
+    "modules": [
+      "QatlibQuantumManyBody.Papers.HarmMultiOtoc19.MainResults.SignConvention"
+    ],
+    "supplemental_results": 0,
+    "theorems": 11,
+    "title": "Exact relaxation dynamics and quantum information scrambling in multiply quenched harmonic chains",
+    "year": "2019"
+  },
+  "HydroSpinLatt21": {
+    "authors": [
+      "Pedro J. Sáenz",
+      "Giuseppe Pucci",
+      "Sam E. Turton",
+      "Alexis Goujon",
+      "Rodolfo R. Rosales",
+      "Jörn Dunkel",
+      "John W. M. Bush"
+    ],
+    "cited_by": [],
+    "claims": 7,
+    "doi": "10.1038/s41586-021-03682-1",
+    "file": "metadata/papers/HydroSpinLatt21.json",
+    "modules": [
+      "QatlibQuantumManyBody.Papers.HydroSpinLatt21.BesselModel.BesselEnergyBalance",
+      "QatlibQuantumManyBody.Papers.HydroSpinLatt21.BesselModel.BesselGkError",
+      "QatlibQuantumManyBody.Papers.HydroSpinLatt21.BesselModel.BesselMemory",
+      "QatlibQuantumManyBody.Papers.HydroSpinLatt21.BesselModel.BoundedSpeed",
+      "QatlibQuantumManyBody.Papers.HydroSpinLatt21.BesselModel.GkTrajectory",
+      "QatlibQuantumManyBody.Papers.HydroSpinLatt21.BesselModel.HistoryLimit",
+      "QatlibQuantumManyBody.Papers.HydroSpinLatt21.BesselModel.LowMemoryReduction",
+      "QatlibQuantumManyBody.Papers.HydroSpinLatt21.BesselModel.MultiSiteDynamics",
+      "QatlibQuantumManyBody.Papers.HydroSpinLatt21.BesselModel.OrbitForceReduction",
+      "QatlibQuantumManyBody.Papers.HydroSpinLatt21.BesselModel.OrbitProjection",
+      "QatlibQuantumManyBody.Papers.HydroSpinLatt21.BesselModel.RotatingGradient",
+      "QatlibQuantumManyBody.Papers.HydroSpinLatt21.BesselModel.SmallOrbit",
+      "QatlibQuantumManyBody.Papers.HydroSpinLatt21.BesselModel.SmallOrbitLimit",
+      "QatlibQuantumManyBody.Papers.HydroSpinLatt21.BesselModel.SmallOrbitMemory",
+      "QatlibQuantumManyBody.Papers.HydroSpinLatt21.GKModel.BesselCoefficientBridge",
+      "QatlibQuantumManyBody.Papers.HydroSpinLatt21.GKModel.BesselDerivative",
+      "QatlibQuantumManyBody.Papers.HydroSpinLatt21.GKModel.BesselLatticeEnergy",
+      "QatlibQuantumManyBody.Papers.HydroSpinLatt21.GKModel.BesselModeSelection",
+      "QatlibQuantumManyBody.Papers.HydroSpinLatt21.GKModel.BesselProfile",
+      "QatlibQuantumManyBody.Papers.HydroSpinLatt21.GKModel.LatticeEnergy",
+      "QatlibQuantumManyBody.Papers.HydroSpinLatt21.GKModel.OpenChainEnergy",
+      "QatlibQuantumManyBody.Papers.HydroSpinLatt21.GKModel.SignedPairPotential",
+      "QatlibQuantumManyBody.Papers.HydroSpinLatt21.GKModel.SpatialBesselKernel",
+      "QatlibQuantumManyBody.Papers.HydroSpinLatt21.Order.IsingGroundStates",
+      "QatlibQuantumManyBody.Papers.HydroSpinLatt21.Order.OrderParameters",
+      "QatlibQuantumManyBody.Papers.HydroSpinLatt21.Rotation.CircularOrbitStability",
+      "QatlibQuantumManyBody.Papers.HydroSpinLatt21.Rotation.ConstantSpeedDifferential",
+      "QatlibQuantumManyBody.Papers.HydroSpinLatt21.Rotation.ConstantSpeedStability",
+      "QatlibQuantumManyBody.Papers.HydroSpinLatt21.Rotation.CoriolisRadialBalance",
+      "QatlibQuantumManyBody.Papers.HydroSpinLatt21.Rotation.PolarKinematics",
+      "QatlibQuantumManyBody.Papers.HydroSpinLatt21.SingleSpin.QuarticSpin",
+      "QatlibQuantumManyBody.Papers.HydroSpinLatt21.WaveCoupling.SymmetricEnergy"
+    ],
+    "supplemental_results": 44,
+    "theorems": 333,
+    "title": "Emergent order in hydrodynamic spin lattices",
+    "year": "2021"
+  },
+  "MatrixProd07": {
+    "arxiv_id": "quant-ph/0608197",
+    "authors": [
+      "D. Perez-Garcia",
+      "F. Verstraete",
+      "M. M. Wolf",
+      "J. I. Cirac"
+    ],
+    "cited_by": [
+      "PerezCan09"
+    ],
+    "claims": 27,
+    "file": "metadata/papers/MatrixProd07.json",
+    "modules": [
+      "QatlibQuantumManyBody.Papers.MatrixProd07.MainResults.Appendix",
+      "QatlibQuantumManyBody.Papers.MatrixProd07.MainResults.Approximation",
+      "QatlibQuantumManyBody.Papers.MatrixProd07.MainResults.CanonicalOBC",
+      "QatlibQuantumManyBody.Papers.MatrixProd07.MainResults.CyclicClock",
+      "QatlibQuantumManyBody.Papers.MatrixProd07.MainResults.Defs",
+      "QatlibQuantumManyBody.Papers.MatrixProd07.MainResults.ParentHamiltonian",
+      "QatlibQuantumManyBody.Papers.MatrixProd07.MainResults.SequentialGeneration.SourceSequential",
+      "QatlibQuantumManyBody.Papers.MatrixProd07.MainResults.Simulation",
+      "QatlibQuantumManyBody.Papers.MatrixProd07.MainResults.TICanonical",
+      "QatlibQuantumManyBody.Papers.MatrixProd07.MainResults.UniquenessLemmas",
+      "QatlibQuantumManyBody.Papers.MatrixProd07.SequentialEmitter"
+    ],
+    "supplemental_results": 3,
+    "theorems": 71,
+    "title": "Matrix Product State Representations",
+    "year": "2007"
+  },
+  "NonHermitian20": {
+    "arxiv_id": "2006.01837",
+    "authors": [
+      "Yuto Ashida",
+      "Zongping Gong",
+      "Masahito Ueda"
+    ],
+    "cited_by": [],
+    "claims": 111,
+    "doi": "10.1080/00018732.2021.1876991",
+    "file": "metadata/papers/NonHermitian20.json",
+    "modules": [
+      "QatlibQuantumManyBody.Papers.NonHermitian20.GapClassify.SourceLineGapHermitianization",
+      "QatlibQuantumManyBody.Papers.NonHermitian20.HermitianPert.SourceGeneralPerturbation",
+      "QatlibQuantumManyBody.Papers.NonHermitian20.MatrixJordan.AppendixGeneralizedEigenspace",
+      "QatlibQuantumManyBody.Papers.NonHermitian20.MatrixJordan.AppendixJordanChainIndependence",
+      "QatlibQuantumManyBody.Papers.NonHermitian20.ResolventBound.SpectralStability",
+      "QatlibQuantumManyBody.Papers.NonHermitian20.SingularPerturb.SourceSingularValueStability"
+    ],
+    "supplemental_results": 0,
+    "theorems": 9,
+    "title": "Non-Hermitian Physics",
+    "year": "2020"
+  },
   "OscDmrError14": {
     "arxiv_id": "1405.2438",
     "authors": [
@@ -19,5 +379,166 @@
     "theorems": 10,
     "title": "Error analysis of the density-matrix renormalization group algorithm for a chain of harmonic oscillators",
     "year": "2014"
+  },
+  "PerezCan09": {
+    "arxiv_id": "0908.1674",
+    "authors": [
+      "D. Pérez-García",
+      "M. Sanz",
+      "C. E. González-Guillén",
+      "M. M. Wolf",
+      "J. I. Cirac"
+    ],
+    "cited_by": [],
+    "claims": 16,
+    "doi": "10.1088/1367-2630/12/2/025010",
+    "file": "metadata/papers/PerezCan09.json",
+    "modules": [
+      "QatlibQuantumManyBody.Papers.PerezCan09.MainResults.TorusWitness"
+    ],
+    "supplemental_results": 0,
+    "theorems": 11,
+    "title": "A canonical form for Projected Entangled Pair States and applications",
+    "year": "2009"
+  },
+  "RandomFermEth15": {
+    "arxiv_id": "1508.05339",
+    "authors": [
+      "Javier M. Magán"
+    ],
+    "cited_by": [],
+    "claims": 10,
+    "doi": "10.1103/physrevlett.116.030401",
+    "file": "metadata/papers/RandomFermEth15.json",
+    "modules": [
+      "QatlibQuantumManyBody.Papers.RandomFermEth15.MainResults.ProjectorCovariance"
+    ],
+    "supplemental_results": 1,
+    "theorems": 8,
+    "title": "Random free fermions: An analytical example of eigenstate thermalization",
+    "year": "2016"
+  },
+  "RenormAlg04": {
+    "arxiv_id": "cond-mat/0407066",
+    "authors": [
+      "F. Verstraete",
+      "J. I. Cirac"
+    ],
+    "cited_by": [
+      "PerezCan09"
+    ],
+    "claims": 6,
+    "file": "metadata/papers/RenormAlg04.json",
+    "modules": [
+      "QatlibQuantumManyBody.Papers.RenormAlg04.MainResults.Construction.SourcePepsConstruction",
+      "QatlibQuantumManyBody.Papers.RenormAlg04.MainResults.Cost.SourceCost",
+      "QatlibQuantumManyBody.Papers.RenormAlg04.MainResults.DoubleLayer",
+      "QatlibQuantumManyBody.Papers.RenormAlg04.MainResults.EigenUpdate.SourceTensorUpdate",
+      "QatlibQuantumManyBody.Papers.RenormAlg04.MainResults.Expectation.SourceDoubleLayer",
+      "QatlibQuantumManyBody.Papers.RenormAlg04.MainResults.ImaginaryStep.SourceImaginaryStep",
+      "QatlibQuantumManyBody.Papers.RenormAlg04.MainResults.PhysicalLegOrder",
+      "QatlibQuantumManyBody.Papers.RenormAlg04.MainResults.Truncation.SourceMpsTruncation"
+    ],
+    "supplemental_results": 5,
+    "theorems": 59,
+    "title": "Renormalization algorithms for Quantum-Many Body Systems in two and higher dimensions",
+    "year": "2004"
+  },
+  "SpinChainMix26": {
+    "arxiv_id": "2610.01190",
+    "authors": [
+      "Leeseok Kim"
+    ],
+    "cited_by": [],
+    "claims": 36,
+    "file": "metadata/papers/SpinChainMix26.json",
+    "modules": [
+      "QatlibQuantumManyBody.Papers.SpinChainMix26.RapidMixing.BlockCounting",
+      "QatlibQuantumManyBody.Papers.SpinChainMix26.RapidMixing.PetzAdjoint",
+      "QatlibQuantumManyBody.Papers.SpinChainMix26.RapidMixing.PoissonClock",
+      "QatlibQuantumManyBody.Papers.SpinChainMix26.RapidMixing.RapidMixingPetz",
+      "QatlibQuantumManyBody.Papers.SpinChainMix26.RapidMixing.RapidMixingPetzCore",
+      "QatlibQuantumManyBody.Papers.SpinChainMix26.RapidMixing.RapidMixingPetzCoreDefs",
+      "QatlibQuantumManyBody.Papers.SpinChainMix26.RapidMixing.RapidMixingPetzDefs",
+      "QatlibQuantumManyBody.Papers.SpinChainMix26.RapidMixing.RapidMixingPetzRefined",
+      "QatlibQuantumManyBody.Papers.SpinChainMix26.RapidMixing.RapidMixingPetzRefinedDefs"
+    ],
+    "supplemental_results": 142,
+    "theorems": 240,
+    "title": "Rapid mixing of quantum spin chains at any finite temperature",
+    "year": "2026"
+  },
+  "StateTransfer03": {
+    "arxiv_id": "quant-ph/0309131",
+    "authors": [
+      "Matthias Christandl",
+      "Nilanjana Datta",
+      "Artur Ekert",
+      "Andrew J. Landahl"
+    ],
+    "cited_by": [],
+    "claims": 8,
+    "doi": "10.1103/PhysRevLett.92.187902",
+    "file": "metadata/papers/StateTransfer03.json",
+    "modules": [
+      "QatlibQuantumManyBody.Papers.StateTransfer03.MainResults.Defs",
+      "QatlibQuantumManyBody.Papers.StateTransfer03.MainResults.Source.CartesianPropagator",
+      "QatlibQuantumManyBody.Papers.StateTransfer03.MainResults.Source.ChainClassification",
+      "QatlibQuantumManyBody.Papers.StateTransfer03.MainResults.Source.ColumnGraph",
+      "QatlibQuantumManyBody.Papers.StateTransfer03.MainResults.Source.EngineeredAmplitude",
+      "QatlibQuantumManyBody.Papers.StateTransfer03.MainResults.Source.EngineeredChain",
+      "QatlibQuantumManyBody.Papers.StateTransfer03.MainResults.Source.HittingTimeSeparation",
+      "QatlibQuantumManyBody.Papers.StateTransfer03.MainResults.Source.HypercubeConstantTime",
+      "QatlibQuantumManyBody.Papers.StateTransfer03.MainResults.Source.HypercubeDistance",
+      "QatlibQuantumManyBody.Papers.StateTransfer03.MainResults.Source.MainResults",
+      "QatlibQuantumManyBody.Papers.StateTransfer03.MainResults.Source.PairChainTransfer"
+    ],
+    "supplemental_results": 3,
+    "theorems": 63,
+    "title": "Perfect state transfer in quantum spin networks",
+    "year": "2004"
+  },
+  "ThreeSatTn12": {
+    "arxiv_id": "1105.3201",
+    "authors": [
+      "Artur García-Sáez",
+      "José I. Latorre"
+    ],
+    "cited_by": [],
+    "claims": 10,
+    "file": "metadata/papers/ThreeSatTn12.json",
+    "modules": [
+      "QatlibQuantumManyBody.Papers.ThreeSatTn12.CutEntropy",
+      "QatlibQuantumManyBody.Papers.ThreeSatTn12.MainResults.ClauseTensor"
+    ],
+    "supplemental_results": 1,
+    "theorems": 14,
+    "title": "An exact tensor network for the 3SAT problem",
+    "year": "2011"
+  },
+  "ZetaDqpt25": {
+    "arxiv_id": "2511.11199",
+    "authors": [
+      "ShiJie Wei",
+      "Yue Zhai",
+      "Quanfeng Lu",
+      "Wentao Yang",
+      "Pan Gao",
+      "Chao Wei",
+      "Junda Song",
+      "Franco Nori",
+      "Tao Xin",
+      "Guilu Long"
+    ],
+    "cited_by": [],
+    "claims": 11,
+    "file": "metadata/papers/ZetaDqpt25.json",
+    "modules": [
+      "QatlibQuantumManyBody.Papers.ZetaDqpt25.MainResults.Normalization"
+    ],
+    "supplemental_results": 0,
+    "theorems": 11,
+    "title": "The Riemann Hypothesis Emerges in Dynamical Quantum Phase Transitions",
+    "year": "2025"
   }
 }

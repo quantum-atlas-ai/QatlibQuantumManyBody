@@ -1,0 +1,86 @@
+{
+  "Qatlib.Papers.HydroSpinLatt21.BesselModel.BesselHistoryOn.balance": {
+    "note": "For any BesselHistoryOn data, every t in [a,b), and every index i, m times r times the ith second-component entry of q′(t) equals D(1−(r(q(t))₂ᵢ)²/u₀²)r(q(t))₂ᵢ plus the specified two-neighbor Bessel force.",
+    "statement_sha256": "e48f28a089b43dfd0b5e64f00e8850d00d6ea0c68ce6fae249b813a1baca3118"
+  },
+  "Qatlib.Papers.HydroSpinLatt21.BesselModel.BesselHistoryOn.comparisonSpeed": {
+    "note": "For any BesselHistoryOn data, every t in the half-open interval [a,b), and every index i, the absolute value of the ith second-component entry of q(t) is at most R.",
+    "statement_sha256": "fde09c6c5732ac1499aa18d5dc9ca22c62a79e0bc03854e449ee5aca7f5b0b85"
+  },
+  "Qatlib.Papers.HydroSpinLatt21.BesselModel.BesselHistoryOn.continuousOn": {
+    "note": "For any BesselHistoryOn data, the state-valued function q is continuous on the closed interval [a,b].",
+    "statement_sha256": "0dc7d4fd30678066955667d452ea2d9c1b0e4621931e70b69ed1ded029526b24"
+  },
+  "Qatlib.Papers.HydroSpinLatt21.BesselModel.BesselHistoryOn.differentiablePhase": {
+    "note": "For any BesselHistoryOn data and every index i, the real-valued function sending t to the ith first-component entry of q(t) is differentiable on ℝ.",
+    "statement_sha256": "a6f0a406e3a89178b0db0303d91d80bcd57693f02b77e60841b3c16e43ed8699"
+  },
+  "Qatlib.Papers.HydroSpinLatt21.BesselModel.BesselHistoryOn.emissionSpeed": {
+    "note": "For any BesselHistoryOn data, every index i, and every real s, the norm of the derivative at s of the ith first-component function of q is at most Ω.",
+    "statement_sha256": "0e09c0a77741573011bee914fb2186d6dc7a1199a93e904a1226841455d57205"
+  },
+  "Qatlib.Papers.HydroSpinLatt21.BesselModel.BesselHistoryOn.hasDeriv": {
+    "note": "For any BesselHistoryOn data and every t in the half-open interval [a,b), q has derivative q′(t) at t within the upper ray [t,∞).",
+    "statement_sha256": "d147377c38e2c4ec205cc9a75d2123677dda84dcaf9fc977f9b5e96dd69e08b2"
+  },
+  "Qatlib.Papers.HydroSpinLatt21.BesselModel.BesselHistoryOn.kinematics": {
+    "note": "Under the BesselHistoryOn hypotheses, for every time t in the half-open interval [a,b), the first component of q' at t equals the second component of q at t.",
+    "statement_sha256": "7cfed5572c13d4fc6a07a7830d24d4d7cf5cb9699e03cc91e68cae2bd0e53f6b"
+  },
+  "Qatlib.Papers.HydroSpinLatt21.BesselModel.BesselTrajectoryOn.acceleration": {
+    "note": "Under the BesselTrajectoryOn hypotheses, for every t in [a,b) and every index i, the second component of q' at t and i equals the Rayleigh drift at the corresponding second component of q plus the two-neighbor Bessel force divided by m r.",
+    "statement_sha256": "29f141ab17ff54a0130f7894aeaca496cd713e481eeb1681c856a8d7b3b092bc"
+  },
+  "Qatlib.Papers.HydroSpinLatt21.BesselModel.BesselTrajectoryOn.continuousOn": {
+    "note": "Under the BesselTrajectoryOn hypotheses, q is continuous on the closed interval [a,b].",
+    "statement_sha256": "5d414795cb1e8dac6abb484a104cd2c32f0e36ee1c5fa83e597dca73ee8dc819"
+  },
+  "Qatlib.Papers.HydroSpinLatt21.BesselModel.BesselTrajectoryOn.hasDeriv": {
+    "note": "Under the BesselTrajectoryOn hypotheses, at every t in [a,b), q has derivative q' t within the upper ray [t,∞) at t.",
+    "statement_sha256": "82d5d531b820c15584370bd77f8a9aa91f408f76142fa3d6f4d3973d9b9c3d6b"
+  },
+  "Qatlib.Papers.HydroSpinLatt21.BesselModel.BesselTrajectoryOn.kinematics": {
+    "note": "Under the BesselTrajectoryOn hypotheses, for every time t in the half-open interval [a,b), the first component of q' at t equals the second component of q at t.",
+    "statement_sha256": "eb3d1d94b940fe0083ad335e9d6da2a89905611873f8dafd7a96497659ff024a"
+  },
+  "Qatlib.Papers.HydroSpinLatt21.BesselModel.BesselTrajectoryOn.measurablePhase": {
+    "note": "Under the BesselTrajectoryOn hypotheses, for every index i, the real-valued function t ↦ (q t).1 i is measurable.",
+    "statement_sha256": "14848b14c50879e1c737262e6e32e3ee95dfcb0fb2815db93dbdbd3c517ce39d"
+  },
+  "Qatlib.Papers.SpinChainMix26.RapidMixing.RapidMixingPetzCoreDefs.BoundedRangeChain.hamiltonian": {
+    "note": "For every bounded-range chain, the Hamiltonian H equals the sum of all its terms.",
+    "statement_sha256": "59f1cead8003a4985b433bce5fd6b241129a87416ded902a6d26b824458e68a2"
+  },
+  "Qatlib.Papers.SpinChainMix26.RapidMixing.RapidMixingPetzCoreDefs.BoundedRangeChain.hermitian": {
+    "note": "For every bounded-range chain, the Hamiltonian H is Hermitian.",
+    "statement_sha256": "b4285ad3827aba34727cbb850e632628c0a9d87be223e9981c1d70b1d09a2dac"
+  },
+  "Qatlib.Papers.SpinChainMix26.RapidMixing.RapidMixingPetzCoreDefs.BoundedRangeChain.term_norm": {
+    "note": "For every bounded-range chain and term index i, the operator spectral norm of terms(i) is at most the range-strength value rs.strength.",
+    "statement_sha256": "3f6853ea02939e05240ec4fa58240d0b909c19cbc429a2897ce1250607854695"
+  },
+  "Qatlib.Papers.SpinChainMix26.RapidMixing.RapidMixingPetzCoreDefs.BoundedRangeChain.term_support": {
+    "note": "For every bounded-range chain and term index i, terms(i) is supported on intervalSites n rs.range i.",
+    "statement_sha256": "eb23c85b0f2f08868601fce97d9ea1cd6e191bb6c85e406cd53277dd3b60479e"
+  },
+  "Qatlib.Papers.SpinChainMix26.RapidMixing.RapidMixingPetzCoreDefs.InfluenceProfile.nonneg": {
+    "note": "For every influence profile and natural number r, the value eta(r) is nonnegative.",
+    "statement_sha256": "a1f3a2149fa82f28e80c842bee95c885061b1dcae91cc493a79dfba2a4edc9be"
+  },
+  "Qatlib.Papers.SpinChainMix26.RapidMixing.RapidMixingPetzCoreDefs.OpenChain.hermitian": {
+    "note": "For every open chain, the Hamiltonian H is Hermitian.",
+    "statement_sha256": "7aa0d41c85a922452f8ee71371478c43eaa05fd810ad7940ffe98f28a901f86c"
+  },
+  "Qatlib.Papers.SpinChainMix26.RapidMixing.RapidMixingPetzCoreDefs.OpenChain.term_norm": {
+    "note": "For every open-chain object and every index i in Fin (n − 1), the OperatorSpectralNorm of self.term i is at most 1.",
+    "statement_sha256": "e8235144ae798647990486fc424e154b056a7cf9718bbf2c2437c792922df569"
+  },
+  "Qatlib.Papers.SpinChainMix26.RapidMixing.RapidMixingPetzCoreDefs.PeriodicChain.hermitian": {
+    "note": "For every periodic-chain object, its matrix self.H is Hermitian.",
+    "statement_sha256": "8dc6d2c24c47cea548f9b09cf5fff50d45b96f8b42a79a12b8dd3867a7908bdf"
+  },
+  "Qatlib.Papers.SpinChainMix26.RapidMixing.RapidMixingPetzCoreDefs.PeriodicChain.term_norm": {
+    "note": "For every periodic-chain object and every index i in Fin n, the OperatorSpectralNorm of self.term i is at most 1.",
+    "statement_sha256": "b3972753e19dffe83655719bed31b48124fe9e4121892f4990e691d81ee30d0e"
+  }
+}
