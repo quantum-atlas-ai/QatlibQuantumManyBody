@@ -1,41 +1,46 @@
-# Quantum many-body systems
+<div align="center">
 
-[简体中文](README.zh.md) · [Planning and receipts](https://github.com/quantum-atlas-ai/QatlibQuantumManyBody/issues) · [Apache-2.0](LICENSE) · [NOTICE](NOTICE)
+# Qatlib · Quantum many-body systems
 
-Tensor networks, locality, entanglement dynamics, topology and thermalization. The [scope](workflow/scope.json) assigns 1,129 [candidate papers](workflow/candidates.csv) to this repository. None have been admitted or registered. The Lean root has no domain declarations. Batch 144 is the final audit.
+[简体中文](README.zh.md) · [Papers](https://quantum-atlas-ai.github.io/qatlib/en/papers.html?repo=QatlibQuantumManyBody) · [Findings](https://quantum-atlas-ai.github.io/qatlib/en/papers.html?repo=QatlibQuantumManyBody&tab=errata) · [Dependencies & builds](https://quantum-atlas-ai.github.io/qatlib/en/papers.html?tab=build) · [Apache-2.0](LICENSE) · [NOTICE](NOTICE)
 
-We formalize original research papers. Reviews, surveys, tutorials, lecture notes and textbooks help locate primary sources. They remain available for citation and do not count as new formalization targets.
+</div>
 
-| Group | Topic | Candidates | Batches |
-|---|---|---:|---:|
-| C21 | Matrix product states and transfer operators | 103 | 1–13 |
-| C24 | Area laws and propagation bounds | 104 | 14–26 |
-| C23 | DMRG and time evolution truncation | 104 | 27–39 |
-| C22 | PEPS, MERA and tensor network contraction | 103 | 40–52 |
-| C25 | Quenches and relaxation | 103 | 53–65 |
-| C26 | Localization and disorder | 97 | 66–78 |
-| C27 | Scrambling and out-of-time-order correlators | 103 | 79–91 |
-| C28 | Floquet systems and time crystals | 103 | 92–104 |
-| C29 | Topological phases and geometric invariants | 103 | 105–117 |
-| C30 | Eigenstate thermalization and quantum chaos | 103 | 118–130 |
-| D11 | Non-Hermitian dynamics and exceptional points | 103 | 131–143 |
+The library focuses on how locality and interactions shape quantum many-body states. Topics include tensor networks, entanglement dynamics, topological phases and thermalization.
 
-## Paper review
+The [reading list](workflow/candidates.csv) is available for review. This library has not yet published paper-specific Lean results. The [source register](workflow/admitted.json) is empty.
 
-From the repository root, use Python 3.11 or later. Batches preserve the source order within each group and contain at most eight works. Only pinned editions with verified digests can be downloaded. The [admission list](workflow/admitted.json) is empty, so the download command makes no requests and writes no files.
+## Using this library
 
-```sh
-python3 -B scripts/fetch_papers.py --check
-python3 -B scripts/fetch_papers.py --list --batch 1
-python3 -m venv .paper-tools
-. .paper-tools/bin/activate
-python -m pip install 'qatlas-cli==0.34.0'
-python -B scripts/fetch_papers.py --download .papers --batch 1
+Install [elan](https://github.com/leanprover/elan) and run the commands from the repository root. The [toolchain](lean-toolchain) selects Lean 4.35.0. [Qatlib v2026.12.10](https://github.com/quantum-atlas-ai/qatlib/releases/tag/v2026.12.10) is the only direct [Lake dependency](lakefile.toml). You can build this library without cloning other domain repositories.
+
+The [root module](QatlibQuantumManyBody.lean) currently imports no Qatlib modules. The [import example](verification/Import.lean) shows how to load the package.
+
+```lean
+import QatlibQuantumManyBody
 ```
 
-## Independent build
+## Papers and findings
 
-Use Lean 4.35.0. The only direct dependency is [Qatlib v2026.12.10](https://github.com/quantum-atlas-ai/qatlib/releases/tag/v2026.12.10). The [baseline](workflow/baseline.json) records Metadata v2026.12.10 and the template revision. Other domain repositories are not required.
+We formalize results from original research papers. Reviews, surveys, tutorials, lecture notes and textbooks serve as background and help locate primary sources.
+
+### Source editions
+
+Use Python 3.11 or later to inspect the reading list. Until an edition and its digest have been verified, the download command retrieves no files.
+
+```sh
+python3 -m venv ../QatlibQuantumManyBody-paper-tools
+. ../QatlibQuantumManyBody-paper-tools/bin/activate
+python -m pip install 'qatlas-cli==0.34.0'
+python -B scripts/fetch_papers.py --list
+python -B scripts/fetch_papers.py --download ../QatlibQuantumManyBody-papers
+```
+
+## Verification
+
+The [version record](workflow/baseline.json) pairs [Qatlib v2026.12.10](https://github.com/quantum-atlas-ai/qatlib/releases/tag/v2026.12.10) with [Metadata v2026.12.10](https://github.com/quantum-atlas-ai/qatlib-metadata/releases/tag/v2026.12.10). The [Lake manifest](lake-manifest.json) fixes transitive dependencies. The [verification workflow](.github/workflows/verify.yml) lists all checks.
+
+These checks validate the package and reference data. The optional Lean check in GitHub Actions verifies the root module and its import example.
 
 ```sh
 python3 -B scripts/check.py lint
@@ -43,4 +48,4 @@ python3 -B scripts/check_work_identities.py
 python3 -B scripts/export_metadata.py
 ```
 
-Automatic checks cover the roster, package lock and source binding. The empty root imports no Qatlib modules and needs no Qatlib artifacts. Run the optional Lean check in the [workflow](.github/workflows/verify.yml) to verify the root and its import. Before admitting papers, enable source retrieval for fixed editions, a full build, lint, consumer tests, axiom checks, compiled declaration export and paper review.
+[Qatlib](https://github.com/quantum-atlas-ai/qatlib) · [Metadata v4](metadata/manifest.json) · [Optional certificates](https://github.com/quantum-atlas-ai/qatlib-certificates)
